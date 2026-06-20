@@ -1,0 +1,25 @@
+    {
+    "empleados": [
+        {
+        "nombre": "sofia",
+        "apellido": "Gomez",
+        "cargo": "Desarrolladora Junior",
+        "area": "Tecnologia",
+        "activo": true
+        },
+        {
+        "nombre": "Carlos",
+        "apellido": "Rojas",
+        "cargo": "Analista de Soporte",
+        "area": "Operaciones",
+        "activo": true
+        },
+        {
+        "nombre": "Felipe",
+        "apellido": "Martinez",
+        "cargo": "Lider de Proyecto",
+        "area": "Tecnologia",
+        "activo": false
+        }
+    ]
+    }

@@ -1,0 +1,28 @@
+    {
+    "productos": [
+        {
+        "nombre": "Monitor 24 pulgadas",
+        "categoria": "Monitores",
+        "precio": 650000,
+        "stock": 2
+        },
+        {
+        "nombre": "Base refrigerante",
+        "categoria": "Accesorios",
+        "precio": 85000,
+        "stock": 0
+        },
+        {
+        "nombre": "Teclado Mecánico RGB",
+        "categoria": "Periféricos",
+        "precio": 180000,
+        "stock": 15
+        },
+        {
+        "nombre": "Mouse Inalámbrico",
+        "categoria": "Periféricos",
+        "precio": 60000,
+        "stock": 0
+        }
+    ]
+    }
